@@ -69,7 +69,7 @@ tqdm = "^4.48"
 
 # Dependencies for Clean
 flask = "^2"
-flask_cors = "^3.0.10"
+flask_cors = ">=3.0.10,<5.0.0"
 metaphone = "^0.6"
 python-stdnum = "^1.16"
 regex = "^2021.8.3"
